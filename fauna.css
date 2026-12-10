@@ -1,0 +1,37 @@
+#faunaTitle {
+    text-align: center;
+    color: green;
+}
+
+.faunaContainer {
+    display: flex;
+    justify-content: center;
+}
+
+#fauna {
+    width: 40%;
+}
+
+#fauna:hover {
+    animation-name: spin, grow;
+    animation-duration: 1.5s, 1.5s;
+}
+
+@keyframes spin {
+    0%{
+        rotate: 0deg;
+    }
+    100% {
+        rotate: 360deg;
+    }
+}
+
+@keyframes grow {
+    0%, 100% {
+        scale: 1.0;
+    }
+
+    50% {
+        scale: 3.0;
+    }
+}
